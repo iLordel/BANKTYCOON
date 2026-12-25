@@ -1,0 +1,139 @@
+<p align="center"><a href="README.md">Русский</a> · <b>English</b></p>
+
+<p align="center"><img src="images/banner_en.png" alt="BANK TYCOON: IDLE — build your bank" width="100%"></p>
+
+<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="320"></a></p>
+
+<p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
+The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
+
+<p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## At a glance
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| **12** bank services | **8** jobs | **15** research topics | **14** projects |
+| **16** director skills | **28** missions | **19** achievements | **3** regions to choose from |
+| **20** random events | **3** stories, **12** endings | **4** seasons and city holidays | **2–4** players in one city |
+
+*The game is in English, Russian and Azerbaijani. The pictures show the Russian version.*
+
+## 🏦 A living bank
+Customers walk in from the street, take a ticket, wait, say what they think and leave happy or not. Select anyone to see why they came.
+
+- **Seven kinds of customers**, from ordinary people to VIPs and companies. Now and then a special guest drops in, such as a celebrity.
+- **Twelve services**: cash, transfers, accounts, cards, deposits, loans, currency exchange, safe boxes and more.
+- **Your own layout**: place cash desks, tables, cash machines and the VIP lounge yourself, and add new wings.
+- **A street cash machine** works even at night, when the bank is closed.
+
+<p align="center"><img src="images/bank.jpg" alt="A large branch of the bank" width="100%"></p>
+
+## 🎨 Your own style
+Logo, colours, metal, walls, floors and furniture. The sign, the staff uniform and the head office change with them. It is free, as often as you like.
+
+<p align="center"><img src="images/style.webp" alt="The same bank in different styles" width="100%"></p>
+
+## 👥 People with character
+- **Everyone is different**: some learn fast, some are lazy, some are born sellers. Find out in an interview, or on the job.
+- **Careers**: training, promotions, holidays, bonuses. Tired people make mistakes, unhappy ones leave, and competitors poach the best.
+- **You are the director**: choose a name and a look. The director arrives by car, works in the office, greets customers and praises the staff.
+- **Sixteen skills** in four fields: negotiation, people, finance, advertising. You cannot learn them all, so every director is different.
+- **Assistants** can take over salaries, promotions, hiring and training.
+
+| Staff | Director skills |
+|:---:|:---:|
+| <img src="images/staff.jpg" alt="Staff window"> | <img src="images/skills.jpg" alt="Director skills"> |
+
+## 🌆 A city that changes
+Snow falls in winter, trees turn yellow in autumn, people open umbrellas in the rain. Cars drive by, and holidays bring fairs, balloons and more visitors.
+
+<p align="center"><img src="images/seasons.webp" alt="Spring, summer, autumn and winter by the bank" width="100%"></p>
+
+| A holiday at the door | New Year fair |
+|:---:|:---:|
+| <img src="images/holiday.jpg" alt="Holiday balloons by the bank"> | <img src="images/newyear.jpg" alt="New Year tree and fair in the park"> |
+
+## 🗺️ Three regions to choose from
+Each has its own currency, names, buildings and invented rival banks.
+
+| Azerbaijan ₼ | Russia ₽ | Europe € |
+|:---:|:---:|:---:|
+| <img src="images/city_azerbaijan.jpg" alt="Azerbaijan"> | <img src="images/city_russia.jpg" alt="Russia"> | <img src="images/city_europe.jpg" alt="Europe"> |
+
+## 📈 From one branch to the bank of the country
+- **Branches** across the city, each with a head, a team and a goal.
+- **A head office** with eight departments and their directors.
+- **Research and projects**: electronic queue, internet bank, mobile app, cyber defence.
+- **The market**: four competitors cut prices, open next door and poach your people.
+- **Other cities**, a national rating and the “Bank of the country” award.
+
+| Branches in the city | Market and competitors |
+|:---:|:---:|
+| <img src="images/branches.jpg" alt="Map of branches"> | <img src="images/market.jpg" alt="Market of banks"> |
+| **National rating** | **Research** |
+| <img src="images/country.jpg" alt="Map of the country and rating"> | <img src="images/research.jpg" alt="Research tree"> |
+
+## 💼 Big money
+The big game opens at bank level five:
+
+- **Mortgages**: families borrow for a home, and the houses really get built in the next street.
+- **Large investments**: a startup, a factory, a business centre or a whole new district. They may bring a profit or a loss.
+- **The stock exchange**: sell a part of the bank and answer to shareholders every quarter.
+- **Mergers**: take over a competitor who has fallen behind.
+- **Other countries**: licences, taxes, exchange rates and their own rules.
+
+| The street your bank has built | Large investments |
+|:---:|:---:|
+| <img src="images/homes.jpg" alt="Homes built with mortgages"> | <img src="images/investments.jpg" alt="Large investments"> |
+
+## ⚡ Never dull
+- **Stories with choices** that last for weeks: a press scandal, a star director with another offer, a factory in debt. The ending depends on you.
+- **Crises**: a jump in inflation, a rate rise, a bank run. Analysts warn you early; preparing is your job.
+- **Central bank inspections**, suspicious operations and robberies. Hire guards and investigators.
+- **Challenges of the month**: three to choose from, with a growing reward for wins in a row.
+- **Results of the month and the year** with awards and confetti.
+
+| A story with choices | Results of the year |
+|:---:|:---:|
+| <img src="images/story.jpg" alt="A story with choices"> | <img src="images/year.jpg" alt="Results of the year"> |
+
+## 🤝 Play with friends
+Create a city, send the code and play with **two, three or four people**: your banks compete in one market. There is also a shared player rating. It is on only with your consent, and you can delete your data. You can play alone without the internet.
+
+## ⏰ The bank works while you are away
+Close the game and the bank keeps earning for up to eight hours, longer with research. A report waits for you when you return.
+
+## ⚙️ Comfort
+- English, Russian and Azerbaijani.
+- Graphics quality, FSR, vertical sync, a frame limit, full screen or window.
+- Interface size, effects on or off, your own keys.
+- **Photo mode** (`F2`) hides the interface, `F12` saves a picture.
+
+<details>
+<summary><b>Controls</b></summary>
+
+| Key | Action |
+|---|---|
+| `W` `A` `S` `D` | move the camera |
+| `Q` / `E` or the middle mouse button | turn |
+| Mouse wheel | zoom |
+| Right mouse button | drag the camera |
+| Left mouse button | select |
+| `Space`, `1` `2` `3` | pause and speed |
+| `R` | turn furniture while placing it |
+| `Esc` | menu |
+
+</details>
+
+## 💾 Installation
+1. Open the [release page](https://github.com/iLordel/BANKTYCOON/releases/latest) and download `BankTycoonIdle_Setup_….exe`.
+2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the installer has no paid digital signature. The checksum of the file is on the release page.
+
+**You need:** Windows 10 or 11, 64-bit. On an integrated Intel UHD 620 the game runs at about 60 frames per second.
+
+Found a bug or have an idea? Write in [Issues](https://github.com/iLordel/BANKTYCOON/issues).
+
+---
+
+<p align="center"><sub>All banks, people and operations in the game are invented. The game is not connected with any real bank.<br>© 2026 LORDEL. All rights reserved.</sub></p>
