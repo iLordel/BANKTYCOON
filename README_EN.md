@@ -2,7 +2,7 @@
 
 <p align="center"><img src="images/banner_en.png" alt="BANK TYCOON: IDLE — build your bank" width="100%"></p>
 
-<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="320"></a></p>
+<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="320"></a>&nbsp;&nbsp;<a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="320"></a></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
@@ -127,12 +127,19 @@ Close the game and the bank keeps earning for up to eight hours, longer with res
 </details>
 
 ## 💾 Installation
-1. Open the [release page](https://github.com/iLordel/BANKTYCOON/releases/latest) and download `BankTycoonIdle_Setup_….exe`.
-2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the installer has no paid digital signature. The checksum of the file is on the release page.
+The game is published in two places, with the same installer:
+
+| Where | What it is good for |
+|---|---|
+| [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | the list of changes and the checksum of the file |
+| [**itch.io**](https://ilordel.itch.io/bank-tycoon-idle) | comments and following the author |
+
+1. Open either page and download `BankTycoonIdle_Setup_….exe`.
+2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the installer has no paid digital signature. The checksum of the file is on the GitHub release page.
 
 **You need:** Windows 10 or 11, 64-bit. On an integrated Intel UHD 620 the game runs at about 60 frames per second.
 
-Found a bug or have an idea? Write in [Issues](https://github.com/iLordel/BANKTYCOON/issues).
+Found a bug or have an idea? Write in [Issues](https://github.com/iLordel/BANKTYCOON/issues) or in the [comments on itch.io](https://ilordel.itch.io/bank-tycoon-idle).
 
 ---
 
