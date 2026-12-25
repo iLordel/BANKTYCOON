@@ -2,7 +2,7 @@
 
 <p align="center"><img src="images/banner_en.png" alt="BANK TYCOON: IDLE — build your bank" width="100%"></p>
 
-<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="320"></a>&nbsp;&nbsp;<a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="320"></a></p>
+<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="265"></a>&nbsp;<a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
@@ -127,19 +127,20 @@ Close the game and the bank keeps earning for up to eight hours, longer with res
 </details>
 
 ## 💾 Installation
-The game is published in two places, with the same installer:
+The game is published in three places, with the same installer:
 
 | Where | What it is good for |
 |---|---|
 | [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | the list of changes and the checksum of the file |
 | [**itch.io**](https://ilordel.itch.io/bank-tycoon-idle) | comments and following the author |
+| [**Game Jolt**](https://gamejolt.com/games/bank-tycoon-idle/1136990) | comments, ratings and news of the game |
 
-1. Open either page and download `BankTycoonIdle_Setup_….exe`.
+1. Open any of these pages and download `BankTycoonIdle_Setup_….exe`.
 2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the installer has no paid digital signature. The checksum of the file is on the GitHub release page.
 
 **You need:** Windows 10 or 11, 64-bit. On an integrated Intel UHD 620 the game runs at about 60 frames per second.
 
-Found a bug or have an idea? Write in [Issues](https://github.com/iLordel/BANKTYCOON/issues) or in the [comments on itch.io](https://ilordel.itch.io/bank-tycoon-idle).
+Found a bug or have an idea? Write in [Issues](https://github.com/iLordel/BANKTYCOON/issues) or in the comments on [itch.io](https://ilordel.itch.io/bank-tycoon-idle) and [Game Jolt](https://gamejolt.com/games/bank-tycoon-idle/1136990).
 
 ---
 

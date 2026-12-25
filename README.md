@@ -2,7 +2,7 @@
 
 <p align="center"><img src="images/banner_ru.png" alt="BANK TYCOON: IDLE — постройте свой банк" width="100%"></p>
 
-<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_ru.png" alt="Скачать для Windows" width="320"></a>&nbsp;&nbsp;<a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_ru.png" alt="Игра на itch.io" width="320"></a></p>
+<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_ru.png" alt="Скачать для Windows" width="265"></a>&nbsp;<a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_ru.png" alt="Игра на itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_ru.png" alt="Игра на Game Jolt" width="265"></a></p>
 
 <p align="center">Вы открываете дверь первого отделения: одна касса, два сотрудника и немного денег.<br>
 Дальше всё решаете вы: кого нанять, кому дать кредит, где открыть филиал и как обойти конкурентов.</p>
@@ -125,19 +125,20 @@
 </details>
 
 ## 💾 Установка
-Игра опубликована в двух местах, установщик один и тот же:
+Игра опубликована в трёх местах, установщик один и тот же:
 
 | Где | Что там удобно |
 |---|---|
 | [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | список новинок и контрольная сумма файла |
 | [**itch.io**](https://ilordel.itch.io/bank-tycoon-idle) | комментарии и подписка на новости автора |
+| [**Game Jolt**](https://gamejolt.com/games/bank-tycoon-idle/1136990) | комментарии, оценки и новости игры |
 
 1. Откройте любую из этих страниц и скачайте `BankTycoonIdle_Setup_….exe`.
 2. Запустите его. Если Windows предупредит о неизвестном издателе, нажмите **«Подробнее» → «Выполнить в любом случае»**: у установщика нет платной цифровой подписи. Контрольная сумма файла указана на странице выпуска GitHub.
 
 **Нужно:** Windows 10 или 11, 64 бита. На встроенной видеокарте Intel UHD 620 игра идёт примерно с 60 кадрами в секунду.
 
-Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/iLordel/BANKTYCOON/issues) или в [комментариях на itch.io](https://ilordel.itch.io/bank-tycoon-idle).
+Нашли ошибку или есть идея? Напишите в [Issues](https://github.com/iLordel/BANKTYCOON/issues) или в комментариях на [itch.io](https://ilordel.itch.io/bank-tycoon-idle) и [Game Jolt](https://gamejolt.com/games/bank-tycoon-idle/1136990).
 
 ---
 
