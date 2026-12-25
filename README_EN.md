@@ -131,12 +131,14 @@ The game is published in three places, with the same installer:
 
 | Where | What it is good for |
 |---|---|
-| [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | the list of changes and the checksum of the file |
+| [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | the installer and a **ZIP that needs no installation**, the list of changes |
 | [**itch.io**](https://ilordel.itch.io/bank-tycoon-idle) | comments and following the author |
 | [**Game Jolt**](https://gamejolt.com/games/bank-tycoon-idle/1136990) | comments, ratings and news of the game |
 
 1. Open any of these pages and download `BankTycoonIdle_Setup_….exe`.
-2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the installer has no paid digital signature. The checksum of the file is on the GitHub release page.
+2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the game has no paid digital signature. The checksums of the files are on the GitHub release page.
+
+**Prefer not to install?** Download `BankTycoonIdle_…_Portable.zip` from [GitHub](https://github.com/iLordel/BANKTYCOON/releases/latest), extract the whole archive to any folder and open `BankTycoonIdle.exe`. It is the same game, and both versions share their saves.
 
 **You need:** Windows 10 or 11, 64-bit. On an integrated Intel UHD 620 the game runs at about 60 frames per second.
 
