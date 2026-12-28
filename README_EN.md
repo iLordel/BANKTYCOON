@@ -2,18 +2,41 @@
 
 <p align="center"><img src="images/banner_en.png" alt="BANK TYCOON: IDLE — build your bank" width="100%"></p>
 
-<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="265"></a>&nbsp;<a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
+<p align="center"><a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/dl_en.png" alt="Download for Windows" width="330"></a>&nbsp;<a href="https://github.com/iLordel/BANKTYCOON/releases/latest"><img src="images/apk_en.png" alt="Download for Android" width="330"></a></p>
+
+<p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
+
+<p align="center"><b>Now on your phone too: version 1.7.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
 
+## 📱 New in 1.7.0
+**The game is out on Android.** It is the same game as on the computer: all the windows, the city and the rules, played with your fingers.
+
+<p align="center"><img src="images/android.jpg" alt="The game on the screen of a phone" width="100%"></p>
+
+- **A guide with arrows** shows a new player what to press and why.
+- **Cleaners and a restroom**: customers drop litter and grumble when it is dirty, and visit the restroom before the queue or before they leave.
+- **Move almost everything**: the ticket kiosk, cabinets, printers, the coffee corner, even the director's table.
+- **A universal worker** sits in for anyone who is ill or on vacation, then goes back to the reserve.
+- **A secretary and a driver** for the director. Compliments are optional.
+- **Spoil a competitor's image**: send people who complain or print an article. The city may find out who did it.
+- **The game tells you** when a new version is out.
+
+| The driver brings the director | A restroom you place yourself |
+|:---:|:---:|
+| <img src="images/driver.jpg" alt="The car of the director by the bank"> | <img src="images/restroom.jpg" alt="The restroom in the bank"> |
+| **Spoil a competitor's image** | **The director's secretary** |
+| <img src="images/tricks.jpg" alt="The market window"> | <img src="images/secretary.jpg" alt="The director window"> |
+
 ## At a glance
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **12** bank services | **8** jobs | **15** research topics | **14** projects |
+| **12** bank services | **11** jobs | **15** research topics | **14** projects |
 | **16** director skills | **28** missions | **19** achievements | **3** regions to choose from |
 | **20** random events | **3** stories, **12** endings | **4** seasons and city holidays | **2–4** players in one city |
 
@@ -24,7 +47,7 @@ Customers walk in from the street, take a ticket, wait, say what they think and 
 
 - **Seven kinds of customers**, from ordinary people to VIPs and companies. Now and then a special guest drops in, such as a celebrity.
 - **Twelve services**: cash, transfers, accounts, cards, deposits, loans, currency exchange, safe boxes and more.
-- **Your own layout**: place cash desks, tables, cash machines and the VIP lounge yourself, and add new wings.
+- **Your own layout**: place cash desks, tables, cash machines, the restroom and the VIP lounge yourself, and add new wings.
 - **A street cash machine** works even at night, when the bank is closed.
 
 <p align="center"><img src="images/bank.jpg" alt="A large branch of the bank" width="100%"></p>
@@ -37,7 +60,7 @@ Logo, colours, metal, walls, floors and furniture. The sign, the staff uniform a
 ## 👥 People with character
 - **Everyone is different**: some learn fast, some are lazy, some are born sellers. Find out in an interview, or on the job.
 - **Careers**: training, promotions, holidays, bonuses. Tired people make mistakes, unhappy ones leave, and competitors poach the best.
-- **You are the director**: choose a name and a look. The director arrives by car, works in the office, greets customers and praises the staff.
+- **You are the director**: choose a name and a look. A driver brings the director in the morning; the director works in the office, greets customers and praises the staff.
 - **Sixteen skills** in four fields: negotiation, people, finance, advertising. You cannot learn them all, so every director is different.
 - **Assistants** can take over salaries, promotions, hiring and training.
 
@@ -106,12 +129,17 @@ Close the game and the bank keeps earning for up to eight hours, longer with res
 
 ## ⚙️ Comfort
 - English, Russian and Azerbaijani.
-- Graphics quality, FSR, vertical sync, a frame limit, full screen or window.
+- On a phone: large buttons, touch controls, a screen that stays on while you play.
+- On a computer: graphics quality, FSR, vertical sync, a frame limit, full screen or window.
 - Interface size, effects on or off, your own keys.
 - **Photo mode** (`F2`) hides the interface, `F12` saves a picture.
 
 <details>
 <summary><b>Controls</b></summary>
+
+**On a phone:** one finger moves the camera, two fingers zoom and turn it, a tap selects.
+
+**On a computer:**
 
 | Key | Action |
 |---|---|
@@ -127,15 +155,23 @@ Close the game and the bank keeps earning for up to eight hours, longer with res
 </details>
 
 ## 💾 Installation
-The game is published in three places, with the same installer:
+The newest version is always on GitHub. It may come to itch.io and Game Jolt later.
 
 | Where | What it is good for |
 |---|---|
-| [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | the installer and a **ZIP that needs no installation**, the list of changes |
+| [**GitHub**](https://github.com/iLordel/BANKTYCOON/releases/latest) | **Windows and Android**, a ZIP that needs no installation, the list of changes |
 | [**itch.io**](https://ilordel.itch.io/bank-tycoon-idle) | comments and following the author |
 | [**Game Jolt**](https://gamejolt.com/games/bank-tycoon-idle/1136990) | comments, ratings and news of the game |
 
-1. Open any of these pages and download `BankTycoonIdle_Setup_….exe`.
+### Android
+1. On the phone, open the [release page](https://github.com/iLordel/BANKTYCOON/releases/latest) and download `BankTycoonIdle_…_Android.apk`.
+2. Open the downloaded file. If the phone asks, allow installation from this source: the game is not on Google Play yet.
+3. Install updates over the old version without deleting the game, and your saves stay.
+
+**You need:** Android 7.1 or newer and a 64-bit ARM processor (almost every phone of recent years).
+
+### Windows
+1. Download `BankTycoonIdle_Setup_….exe`.
 2. Run it. If Windows warns about an unknown publisher, choose **More info → Run anyway**: the game has no paid digital signature. The checksums of the files are on the GitHub release page.
 
 **Prefer not to install?** Download `BankTycoonIdle_…_Portable.zip` from [GitHub](https://github.com/iLordel/BANKTYCOON/releases/latest), extract the whole archive to any folder and open `BankTycoonIdle.exe`. It is the same game, and both versions share their saves.
