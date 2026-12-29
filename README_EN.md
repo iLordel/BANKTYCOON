@@ -6,14 +6,14 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>Now on your phone too: version 1.7.0 for Windows and Android</b></p>
+<p align="center"><b>Now on your phone too: version 1.7.1 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
 
-## 📱 New in 1.7.0
+## 📱 New in 1.7
 **The game is out on Android.** It is the same game as on the computer: all the windows, the city and the rules, played with your fingers.
 
 <p align="center"><img src="images/android.jpg" alt="The game on the screen of a phone" width="100%"></p>
@@ -24,6 +24,7 @@ The rest is up to you: whom to hire, who gets a loan, where to open a branch and
 - **A universal worker** sits in for anyone who is ill or on vacation, then goes back to the reserve.
 - **A secretary and a driver** for the director. Compliments are optional.
 - **Spoil a competitor's image**: send people who complain or print an article. The city may find out who did it.
+- **The way to the next level**: tap the level at the top, and a scale shows what is still needed and how to get it.
 - **The game tells you** when a new version is out.
 
 | The driver brings the director | A restroom you place yourself |
