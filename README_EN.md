@@ -6,12 +6,28 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>Now on your phone too: version 1.7.1 for Windows and Android</b></p>
+<p align="center"><b>Build the bank your way: version 1.8.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## 🏗️ New in 1.8
+**Build the bank the way you like.**
+
+- **Walls, doors and whole rooms** inside the bank can be moved: draw a frame around a room, and it goes with its furniture.
+- **Your own floor**: nine kinds, laid square by square wherever you like.
+- **Loan and deposit departments**: you set the sums, the rates and the limits.
+- **VIP customers in a limousine**, some with bodyguards in black suits.
+- **Troublemakers** break computers when the bank has no guard.
+- **The next updates** install from inside the game with one button.
+
+| A whole room has moved | A VIP customer with a bodyguard |
+|:---:|:---:|
+| <img src="images/room.jpg" alt="A whole room has moved"> | <img src="images/vip.jpg" alt="A VIP customer with a bodyguard"> |
+| **The loan department** | **Your own floor** |
+| <img src="images/loans.jpg" alt="The loan department"> | <img src="images/floor.jpg" alt="Your own floor"> |
 
 ## 📱 New in 1.7
 **The game is out on Android.** It is the same game as on the computer: all the windows, the city and the rules, played with your fingers.
