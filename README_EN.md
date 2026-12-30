@@ -6,12 +6,30 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>Graphics for every device: version 1.11.0 for Windows and Android</b></p>
+<p align="center"><b>Nights, gold and a stadium with your name: version 1.12.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## 🏟️ New in 1.12
+**The bank works at night too, and a stadium in the city carries its name.**
+
+- **The night branch** until 23:00: a taxi driver, a baker, a DJ, a sleepwalker, the Count and other unusual guests. Fees are higher, robbers are bolder.
+- **Gold in the vault**: the bars lie behind a grille, the price goes up and down, an armoured van carries them and gangs hunt them.
+- **The auction of pledges**: a loan is not repaid, and a car, a boat, a flat or a shop stays with the bank. Competitors bid, and you hold the hammer.
+- **Gifts to the city**: a park, a school and a stadium with the sign of your bank. There is a match every week, and more people come.
+- **Scenarios**: «Save the bankrupt bank» in 60 days, «A crisis from the first day», «The gold rush».
+- **The sandbox**: as much money as you want, just build.
+
+| Guests of the night | A match at the stadium |
+|:---:|:---:|
+| <img src="images/night_guests.jpg" alt="Unusual guests in the hall at night"> | <img src="images/stadium.jpg" alt="The stadium with the name of the bank on the day of a match"> |
+| **The auction of pledges** | **Gold behind the grille** |
+| <img src="images/auction.jpg" alt="Bids for a pledge, the player holds the hammer"> | <img src="images/gold.jpg" alt="Gold bars in the vault"> |
+| **A park with the name of the bank** | **A school with the name of the bank** |
+| <img src="images/park.jpg" alt="A park with a pond, a bridge and a merry-go-round"> | <img src="images/school.jpg" alt="A school with a ball court and a playground"> |
 
 ## 🌿 New in 1.11
 **Five graphics modes: from an old laptop to a strong video card.**
@@ -104,7 +122,7 @@ The rest is up to you: whom to hire, who gets a loan, where to open a branch and
 | | | | |
 |:---:|:---:|:---:|:---:|
 | **12** bank services | **11** jobs | **15** research topics | **14** projects |
-| **16** director skills | **28** missions | **19** achievements | **3** regions to choose from |
+| **16** director skills | **28** missions | **24** achievements | **3** regions to choose from |
 | **20** random events | **3** stories, **12** endings | **4** seasons and city holidays | **2–4** players in one city |
 
 *The game is in English, Russian and Azerbaijani. The pictures show the Russian version.*
