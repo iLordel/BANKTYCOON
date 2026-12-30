@@ -6,12 +6,44 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>A bank where people talk to you: version 1.9.0 for Windows and Android</b></p>
+<p align="center"><b>Graphics for every device: version 1.11.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## 🌿 New in 1.11
+**Five graphics modes: from an old laptop to a strong video card.**
+
+<p align="center"><img src="images/modes.jpg" alt="The same view in the five graphics modes" width="100%"></p>
+
+- **Low, Medium, High, Ultra and Cinematic**: the game advises a mode for your video card or phone, and a heavy one can be tried first.
+- **Real grass** with flowers, and with fallen leaves in autumn.
+- **Winter with white roofs**, thick snow and drifts.
+- **Wet roads and puddles** in the rain, beams under the street lamps at night.
+- **The floor of the hall mirrors** people and furniture in Ultra and Cinematic.
+- **Photo mode on a phone**: a picture of your bank goes to the gallery.
+
+| Grass and flowers | Winter |
+|:---:|:---:|
+| <img src="images/grass.jpg" alt="Grass and flowers by the bank"> | <img src="images/winter.jpg" alt="Snow on the lawns and trees"> |
+| **A winter evening** | **Mirrors in the floor** |
+| <img src="images/winternight.jpg" alt="A beam of a street lamp and falling snow"> | <img src="images/mirror.jpg" alt="The floor of the hall mirrors the desks"> |
+
+## 🌙 Also new in 1.11: night and cash in transit
+**Night falls in the city, and money comes in an armoured van.**
+
+- **Day and night**: a sunset by the season, street lamps, light in the windows and the lit sign of your bank. If you like an endless day, turn the night off in the settings.
+- **Cash in transit**: cash machines run empty, and an armoured van with two guards brings the money.
+- **Attacks on the road**: you hear a siren and see a red button with a countdown. Call the police, send your own guard or give the money away: you decide.
+- **Larger text**: three sizes in the settings, and on a phone the large one is on from the start.
+
+| Evening at the bank | The flame towers at night |
+|:---:|:---:|
+| <img src="images/night.jpg" alt="The sign of the bank and street lamps at night"> | <img src="images/flames.jpg" alt="The flame towers at night"> |
+| **An attack on the van** | **Large text on a phone** |
+| <img src="images/van.jpg" alt="An attack on the armoured van"> | <img src="images/bigtext.jpg" alt="Large text on a phone"> |
 
 ## 💬 New in 1.9
 **People come to the director, and the bank grows upwards.**
@@ -104,7 +136,7 @@ Logo, colours, metal, walls, floors and furniture. The sign, the staff uniform a
 | <img src="images/staff.jpg" alt="Staff window"> | <img src="images/skills.jpg" alt="Director skills"> |
 
 ## 🌆 A city that changes
-Snow falls in winter, trees turn yellow in autumn, people open umbrellas in the rain. Cars drive by, and holidays bring fairs, balloons and more visitors.
+Snow falls in winter, trees turn yellow in autumn, people open umbrellas in the rain, and lamps and windows light up in the evening. Cars drive by, and holidays bring fairs, balloons and more visitors.
 
 <p align="center"><img src="images/seasons.webp" alt="Spring, summer, autumn and winter by the bank" width="100%"></p>
 
@@ -165,9 +197,10 @@ Close the game and the bank keeps earning for up to eight hours, longer with res
 ## ⚙️ Comfort
 - English, Russian and Azerbaijani.
 - On a phone: large buttons, touch controls, a screen that stays on while you play.
-- On a computer: graphics quality, FSR, vertical sync, a frame limit, full screen or window.
-- Interface size, effects on or off, your own keys.
-- **Photo mode** (`F2`) hides the interface, `F12` saves a picture.
+- Five graphics modes on a computer and on a phone.
+- On a computer: FSR, vertical sync, a frame limit, full screen or window.
+- Interface and text size, effects on or off, your own keys.
+- **Photo mode** hides the interface and saves a picture: `F2` and `F12` on a computer, a button in the menu on a phone.
 
 <details>
 <summary><b>Controls</b></summary>
@@ -211,7 +244,7 @@ The newest version is always on GitHub. It may come to itch.io and Game Jolt lat
 
 **Prefer not to install?** Download `BankTycoonIdle_…_Portable.zip` from [GitHub](https://github.com/iLordel/BANKTYCOON/releases/latest), extract the whole archive to any folder and open `BankTycoonIdle.exe`. It is the same game, and both versions share their saves.
 
-**You need:** Windows 10 or 11, 64-bit. On an integrated Intel UHD 620 the game runs at about 60 frames per second.
+**You need:** Windows 10 or 11, 64-bit. On an integrated Intel UHD 620 the mode Low runs at about 60 frames per second and Medium at about 40. High, Ultra and Cinematic are made for a separate video card.
 
 Found a bug or have an idea? Write in [Issues](https://github.com/iLordel/BANKTYCOON/issues) or in the comments on [itch.io](https://ilordel.itch.io/bank-tycoon-idle) and [Game Jolt](https://gamejolt.com/games/bank-tycoon-idle/1136990).
 
