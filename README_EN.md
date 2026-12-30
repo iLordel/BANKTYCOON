@@ -6,12 +6,30 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>Build the bank your way: version 1.8.0 for Windows and Android</b></p>
+<p align="center"><b>A bank where people talk to you: version 1.9.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## 💬 New in 1.9
+**People come to the director, and the bank grows upwards.**
+
+- **Talks in the hall**: a delayed payment, a lower rate, books for a school. Your answer decides about money, reputation and whether the person comes back.
+- **Six regular customers** with stories of their own: help a student open a café, or lose him to a rival.
+- **Swindlers**: compare the photo, the name, the number and the date, find the false banknotes and call the guard.
+- **A second floor** with stairs, rooms and people.
+- **Decor**: 22 things from paintings to a grand piano, and 16 wall colours. People wait more patiently in a beautiful hall.
+- **Ready rooms**: buy an office as a whole, or save your own and use it again.
+- **Tasks of the day**, a present for every day in a row, and **holidays by the calendar** with garlands, a tree and a fair.
+- **Notifications on the phone**: “The loan is paid back”, “Time to collect the profit”.
+
+| Somebody waits for the director | A forged application |
+|:---:|:---:|
+| <img src="images/talk.jpg" alt="A request and three answers"> | <img src="images/papers.jpg" alt="An application with a strange photo"> |
+| **New Year in the bank** | **The second floor** |
+| <img src="images/garlands.jpg" alt="Garlands, a tree and a fair"> | <img src="images/upstairs.jpg" alt="A room upstairs"> |
 
 ## 🏗️ New in 1.8
 **Build the bank the way you like.**
