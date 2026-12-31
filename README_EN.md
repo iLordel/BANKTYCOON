@@ -6,12 +6,30 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>Nights, gold and a stadium with your name: version 1.12.0 for Windows and Android</b></p>
+<p align="center"><b>The living bank: version 1.13.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## 🚶 New in 1.13
+**The bank and the city are alive.**
+
+- **People are busy**: they call, chat, doze off and get angry in the queue, money and papers go from hand to hand, and the staff does not sit still.
+- **Streets with passers-by**: couples, children, runners, pigeons at the fountain, a bus with the name of your bank, a fair with sellers. Cars let people cross.
+- **The machines work**: notes slide out of the cash machine, a ticket out of the kiosk, and a decision comes down as a stamp.
+- **Building works before your eyes**: a wing grows wall by wall, builders in helmets carry bricks, furniture lands in a cloud of dust.
+- **A robbery inside the hall**: the gang at the cash desk, all hands up, tense music.
+- **A match with a score** at the stadium, breaks at the school, ducks in the park, trees in the wind, a thunderstorm.
+- **The city sounds**: birds, crickets, rain, thunder, hammers, applause and evening music.
+- **Buttons explain** how much money is missing, and «Dismiss» asks once more. Nobody quits while you are away.
+
+| A wing is built | A match with a score |
+|:---:|:---:|
+| <img src="images/works.jpg" alt="Builders in helmets, a scaffold and growing walls"> | <img src="images/match.jpg" alt="Players and fans at the stadium"> |
+| **The street by the bank** | **A robbery** |
+| <img src="images/street_life.jpg" alt="The bus with the name of the bank at its stop, and passers-by"> | <img src="images/robbery_inside.jpg" alt="A gang in the hall, all hands up"> |
 
 ## 🏟️ New in 1.12
 **The bank works at night too, and a stadium in the city carries its name.**
