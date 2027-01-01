@@ -6,12 +6,28 @@
 
 <p align="center"><a href="https://ilordel.itch.io/bank-tycoon-idle"><img src="images/itch_en.png" alt="The game on itch.io" width="265"></a>&nbsp;<a href="https://gamejolt.com/games/bank-tycoon-idle/1136990"><img src="images/gamejolt_en.png" alt="The game on Game Jolt" width="265"></a></p>
 
-<p align="center"><b>The living bank: version 1.13.0 for Windows and Android</b></p>
+<p align="center"><b>An insurance department and events you can see: version 1.14.0 for Windows and Android</b></p>
 
 <p align="center">You open the door of your first branch: one cash desk, two employees and a little money.<br>
 The rest is up to you: whom to hire, who gets a loan, where to open a branch and how to beat the competitors.</p>
 
 <p align="center"><img src="images/hall.webp" alt="The living hall of the bank: customers, cash desks, cash machines" width="100%"></p>
+
+## ☂️ New in 1.14
+**An insurance department, events you can see, and the right to take away whatever you like.**
+
+- **Policies for a car, a home and a shop.** Accidents, fires and storms happen in the city, and you see them in the street. Then people come with a claim: compare the policy, the day, the number and the sum with the journal of the city and decide whether to pay or whether it is a lie.
+- **No electricity**: the lamps go out, people use their phones, lanterns stand on the desks, a generator at the entrance brings the light back.
+- **The street is dug up**: an excavator digs a pit opposite the bank, workers in helmets go about, the cars drive round.
+- **A storm, technicians, an inspector, reporters, workers with placards** and a collection for the hospital are seen too, not only written.
+- **Take away whatever you like**: desks, partitions, plants or a whole room. The game tells you beforehand who gets another place.
+- **No desk for a new employee?** Buy it right in the window where people are hired.
+
+| No electricity | The street is dug up |
+|:---:|:---:|
+| <img src="images/power_cut.jpg" alt="A dark hall, people light their way with phones"> | <img src="images/road_works.jpg" alt="An excavator and workers at a pit opposite the bank"> |
+| **A fire in the city** | **An insurance claim** |
+| <img src="images/fire.jpg" alt="Firemen at a burning house, the ladder is raised"> | <img src="images/claim.jpg" alt="The policy, the claim and the journal of the city side by side"> |
 
 ## 🚶 New in 1.13
 **The bank and the city are alive.**
